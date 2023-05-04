@@ -8,7 +8,7 @@ directories:
 
 files:
   - "**/*"
-  - "!build.js"
+  - "!build.*"
   - "!docs"
 
 # Disabled remote build as Electron Build Service is currently unavailable
